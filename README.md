@@ -17,11 +17,6 @@
 - ⚡ **Execution Over Hype:** Rather than getting trapped in theoretical trends or generic marketing, my focus is technical execution: architecting autonomous multi-agent systems, deploying self-hosted inference infrastructure, engineering automated workflow pipelines, and crafting resilient full-stack applications.
 - 🚀 **The Journey:** My fascination with computers began early in Grade 3, exploring operating systems, networking, and cybersecurity. Over the years, that evolved through early web development, competitive athletics, e-commerce entrepreneurship, and a deep resurgence with the modern AI revolution.
 - 🛠️ **Current Focus:** Leading and architecting systems including:
-  - **Chief of Agents** — Multi-agent project orchestration & autonomous execution.
-  - **Not Limited** — Removing technical and financial barriers to building.
-  - **GPU Rental Kit** — Automated on-demand GPU provisioning for inference and fine-tuning.
-  - Mentoring builders to ship production software independently via modern spec-driven development.
-
 ---
 
 ### 🧠 Focus Areas
