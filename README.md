@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30" width="30" alt="cat typing"> I'm Tyson Tran</h1>
-  <h3>Full-Stack Developer · AI Engineer · Systems Architect · Tech Educator</h3>
+  <h3>Full-Stack Developer · AI Engineer · Systems Architect · Tech Advisor</h3>
 
   <p>
     <a href="https://tysontranthai.site/"><img src="https://img.shields.io/badge/Portfolio-tysontranthai.site-00FFFF?style=flat-square&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>&nbsp;
