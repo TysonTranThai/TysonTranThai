@@ -16,7 +16,8 @@
 - 👋 I'm **Tyson (Trần Thái Sơn)** — an AI Engineer, Full-Stack Developer, Systems Architect, and Educator based in Vietnam.
 - ⚡ **Execution Over Hype:** Rather than getting trapped in theoretical trends or generic marketing, my focus is technical execution: architecting autonomous multi-agent systems, deploying self-hosted inference infrastructure, engineering automated workflow pipelines, and crafting resilient full-stack applications.
 - 🚀 **The Journey:** My fascination with computers began early in Grade 3, exploring operating systems, networking, and cybersecurity. Over the years, that evolved through early web development, competitive athletics, e-commerce entrepreneurship, and a deep resurgence with the modern AI revolution.
-- 🛠️ **Current Focus:** Leading and architecting systems including: Founder/Co-founder/CTO/Product Lead Hydro Production, a tec startup based in Vietnam. Our vision is to make Ai simple to the core for people who aren't familiar with tec in other words non-tecs. Hydro Production currently has 2 project within it: HydroBot(Ai harness made simple efficient and fast) & HydroDrive(Cloud storage that behave feel and work exactly like it was on local with wifi streaming tecnology to stream and use straight off of cloud storage).  
+- 🛠️ **Current Focus:** Leading Hydro Production, a Vietnam-based tech startup, across founder, CTO, and product roles. Our vision is to make AI simple at its core for people who aren't familiar with technology — in other words, non-technical users. Hydro Production currently has two products: **HydroBot** (an AI harness made simple, efficient, and fast) and **HydroDrive** (cloud storage that feels and works exactly like local storage, with Wi-Fi streaming so files can be used directly from the cloud).
+
 ---
 
 ### 🧠 Focus Areas
@@ -31,12 +32,12 @@
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TysonTranThai&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="TysonTranThai's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=TysonTranThai&theme=dark&hide_border=true" alt="TysonTranThai's GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TysonTranThai&theme=github_dark" alt="Tyson Tran's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TysonTranThai&theme=github_dark" alt="Tyson Tran's most-used languages" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TysonTranThai&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=TysonTranThai&theme=dark&hide_border=true" alt="Tyson Tran's GitHub streak" />
 </p>
 
 <div align="center">
