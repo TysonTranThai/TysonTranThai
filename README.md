@@ -16,7 +16,7 @@
 - 👋 I'm **Tyson (Trần Thái Sơn)** — an AI Engineer, Full-Stack Developer, Systems Architect, and Educator based in Vietnam.
 - ⚡ **Execution Over Hype:** Rather than getting trapped in theoretical trends or generic marketing, my focus is technical execution: architecting autonomous multi-agent systems, deploying self-hosted inference infrastructure, engineering automated workflow pipelines, and crafting resilient full-stack applications.
 - 🚀 **The Journey:** My fascination with computers began early in Grade 3, exploring operating systems, networking, and cybersecurity. Over the years, that evolved through early web development, competitive athletics, e-commerce entrepreneurship, and a deep resurgence with the modern AI revolution.
-- 🛠️ **Current Focus:** Leading Hydro Production, a Vietnam-based tech startup, across founder, CTO, and product roles. Our vision is to make AI simple at its core for people who aren't familiar with technology — in other words, non-technical users. Hydro Production currently has two products: **HydroBot** (an AI harness made simple, efficient, and fast) and **HydroDrive** (cloud storage that feels and works exactly like local storage, with Wi-Fi streaming so files can be used directly from the cloud).
+- 🛠️ **Current Focus:** Leading OryBot, a Vietnam-based tech startup, across founder, CTO, and product roles. Our vision is to make AI simple at its core for people who aren't familiar with technology — in other words, non-technical users. I currently work on 2 startups **OryBot** (an AI harness made simple, efficient, and fast) and **HydroDrive** (cloud storage that feels and works exactly like local storage, with Wi-Fi streaming so files can be used directly from the cloud).
 
 ---
 
